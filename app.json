@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Night Walk Companion",
+    "slug": "night-walk-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0B10"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0B10"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.SEND_SMS",
+        "android.permission.CALL_PHONE",
+        "android.permission.VIBRATE",
+        "android.permission.RECEIVE_BOOT_COMPLETED"
+      ],
+      "package": "com.nightwalkcompanion.app"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nightwalkcompanion.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Night Walk Companion monitors background audio to detect distress sounds and trigger emergency alerts.",
+        "NSLocationWhenInUseUsageDescription": "Night Walk Companion uses your location to include precise coordinates in emergency alerts sent to your contacts."
+      }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Night Walk Companion uses your location to send precise coordinates to emergency contacts during an SOS alert."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Night Walk Companion monitors background audio to detect distress sounds and trigger emergency alerts automatically."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "night-walk-companion"
+      }
+    }
+  }
+}
